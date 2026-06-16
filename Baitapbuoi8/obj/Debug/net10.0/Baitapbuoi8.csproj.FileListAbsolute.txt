@@ -1,0 +1,14 @@
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\bin\Debug\net10.0\Baitapbuoi8.exe
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\bin\Debug\net10.0\Baitapbuoi8.deps.json
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\bin\Debug\net10.0\Baitapbuoi8.runtimeconfig.json
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\bin\Debug\net10.0\Baitapbuoi8.dll
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\bin\Debug\net10.0\Baitapbuoi8.pdb
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\Baitapbuoi8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\Baitapbuoi8.AssemblyInfoInputs.cache
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\Baitapbuoi8.AssemblyInfo.cs
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\Baitapbuoi8.csproj.CoreCompileInputs.cache
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\Baitapbuoi8.dll
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\refint\Baitapbuoi8.dll
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\Baitapbuoi8.pdb
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\Baitapbuoi8.genruntimeconfig.cache
+C:\Users\PC\RiderProjects\Baitapbuoi8\Baitapbuoi8\obj\Debug\net10.0\ref\Baitapbuoi8.dll
