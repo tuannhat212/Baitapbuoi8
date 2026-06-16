@@ -199,9 +199,19 @@ DoanDung: Console.WriteLine("Chuc mung, ban da doan dung!");
 *****
 */ 
 //Yêu cầu: Chỉ dùng một vòng lặp (do-while hoặc while), kết hợp goto để điều khiển việc xuống dòng và in sao.
-
-
-
+Console.WriteLine("Nhap vao so n:");
+int soNNhap = int.Parse(Console.ReadLine());
+int soSaoTrenDong = 1;
+do
+{
+    for (int i = 1; i <= soSaoTrenDong; i++)
+    {
+        Console.Write("*");
+    }
+    soSaoTrenDong++;
+    Console.WriteLine();
+    if (soSaoTrenDong > soNNhap) break;
+} while (true);
 //Bài 13: Xử lý mảng phức tạp
 //Cho mảng: int[] data = { 10, -5, 20, 0, 15, -8, 25, 30, -3, 40 };
 //Yêu cầu:
